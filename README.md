@@ -38,5 +38,9 @@ las.well["COMP"]     # company name
 ## Repository
 
 ```
-No1MLEngineer/haql-lasio (private)
+haql-lab/haql-lasio
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
